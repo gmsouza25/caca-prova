@@ -65,7 +65,7 @@
       "id": "fgv-concursoseducs",
       "orgao": "Secretaria da Educação do Estado de São Paulo",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
+      "cargo": "Professor de Ensino Fundamental e Médio",
       "escolaridade": "medio",
       "area": [
         "educacao",
@@ -77,7 +77,7 @@
       "lng": -46.6333,
       "salario": 2300,
       "vagas": null,
-      "dt_publicacao": null,
+      "dt_publicacao": "2026-11-24",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2026-12-09",
       "dt_prova": null,
@@ -86,7 +86,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-spaguas26",
@@ -103,7 +104,7 @@
       "lng": -46.6333,
       "salario": 12070,
       "vagas": 190,
-      "dt_publicacao": null,
+      "dt_publicacao": "2026-11-12",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2026-12-17",
       "dt_prova": null,
@@ -112,13 +113,14 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-tjpb26",
       "orgao": "para Tribunal de Justiça do Estado da Paraíba",
       "esfera": "Estadual",
-      "cargo": "Cargo não informado",
+      "cargo": "Analista",
       "escolaridade": "superior",
       "area": [
         "juridica"
@@ -138,7 +140,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-psabdi",
@@ -156,16 +159,17 @@
       "lng": null,
       "salario": null,
       "vagas": null,
-      "dt_publicacao": null,
-      "dt_inscricao_abre": null,
-      "dt_inscricao_fecha": null,
-      "dt_prova": null,
+      "dt_publicacao": "2026-10-20",
+      "dt_inscricao_abre": "2026-10-20",
+      "dt_inscricao_fecha": "2026-11-10",
+      "dt_prova": "2026-12-20",
       "regime": null,
       "link": "https://conhecimento.fgv.br/concursos/psabdi",
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-tjscjuiz26",
@@ -191,7 +195,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-tjap26",
@@ -217,7 +222,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-pmsguarda2026",
@@ -320,13 +326,14 @@
       "dt_publicacao": null,
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2026-12-10",
-      "dt_prova": null,
+      "dt_prova": "2026-12-13",
       "regime": "estatutario",
       "link": "https://conhecimento.fgv.br/concursos/tjrsjuiz26",
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-trf5juiz26",
@@ -359,18 +366,18 @@
       "id": "fgv-csjt23",
       "orgao": "Conselho Superior da Justiça do Trabalho",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
+      "cargo": "Juiz do Trabalho Substituto",
       "escolaridade": "superior",
       "area": [
         "trabalho"
       ],
-      "cidade": "Não informado",
-      "estado": "",
+      "cidade": "Brasília",
+      "estado": "DF",
       "lat": null,
       "lng": null,
       "salario": null,
       "vagas": null,
-      "dt_publicacao": null,
+      "dt_publicacao": "2024-06-27",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": null,
       "dt_prova": null,
@@ -379,7 +386,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-alesc23",
@@ -394,7 +402,7 @@
       "lng": -48.5485,
       "salario": 12300,
       "vagas": 18,
-      "dt_publicacao": null,
+      "dt_publicacao": "2024-02-01",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2026-12-14",
       "dt_prova": null,
@@ -403,7 +411,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-pgm",
@@ -429,7 +438,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-alema23",
@@ -453,7 +463,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-tjmsjuiz23",
@@ -473,13 +484,14 @@
       "dt_publicacao": null,
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2026-12-10",
-      "dt_prova": null,
+      "dt_prova": "2023-06-30",
       "regime": "estatutario",
       "link": "https://conhecimento.fgv.br/concursos/tjmsjuiz23",
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-banestes22",
@@ -505,13 +517,14 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-rfb22",
       "orgao": "Receita Federal do Brasil",
       "esfera": "Federal",
-      "cargo": "Cargo não informado",
+      "cargo": "Auditor, Analista",
       "escolaridade": null,
       "area": [
         "fiscal"
@@ -525,21 +538,24 @@
       "dt_publicacao": null,
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": null,
-      "dt_prova": null,
+      "dt_prova": "2025-04-21",
       "regime": null,
       "link": "https://conhecimento.fgv.br/concursos/rfb22",
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-cgmrj23",
       "orgao": "Controladoria Geral do Município do Rio de Janeiro",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
-      "escolaridade": null,
-      "area": [],
+      "cargo": "Contador",
+      "escolaridade": "superior",
+      "area": [
+        "financeira"
+      ],
       "cidade": "Rio de Janeiro",
       "estado": "RJ",
       "lat": -22.9068,
@@ -555,7 +571,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-mpsp",
@@ -579,7 +596,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-tcees22",
@@ -606,7 +624,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-pmespcabo22",
@@ -624,7 +643,7 @@
       "lng": -46.6333,
       "salario": 5482.21,
       "vagas": 2000,
-      "dt_publicacao": null,
+      "dt_publicacao": "2026-03-02",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2026-12-22",
       "dt_prova": null,
@@ -633,7 +652,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-agenersa2022",
@@ -10182,9 +10202,9 @@
   "llm": {
     "model": "gemini-3.6-flash",
     "processados": 18,
-    "nAlterados": 6,
-    "nErros": 12,
-    "lidosDeEdital": 6,
+    "nAlterados": 18,
+    "nErros": 0,
+    "lidosDeEdital": 18,
     "estimados": 0,
     "semEdital": 0,
     "aplicado": true,
