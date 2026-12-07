@@ -986,7 +986,7 @@
       "id": "fcc-dpeam124",
       "orgao": "Defensoria Publica do Estado do Amazonas",
       "esfera": "Estadual",
-      "cargo": "Cargo não informado",
+      "cargo": "Analista de Defensoria - Área Jurídica",
       "escolaridade": "superior",
       "area": [
         "juridica"
@@ -1006,13 +1006,15 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-tjuce125",
       "orgao": "Tribunal de Justiça do Estado do Ceará",
       "esfera": "Estadual",
-      "cargo": "Cargo não informado",
+      "cargo": "Técnico Judiciário",
       "escolaridade": "superior",
       "area": [
         "juridica"
@@ -1032,7 +1034,9 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-semef125",
@@ -1049,8 +1053,8 @@
       "estado": "",
       "lat": null,
       "lng": null,
-      "salario": null,
-      "vagas": null,
+      "salario": 15000,
+      "vagas": 10,
       "dt_publicacao": null,
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": null,
@@ -1060,7 +1064,9 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-dpeba125",
@@ -1086,21 +1092,25 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-fuflo126",
       "orgao": "Fundação para Conservação e a Produção Florestal de São Paulo",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
-      "escolaridade": null,
-      "area": [],
+      "cargo": "Analista de Meio Ambiente",
+      "escolaridade": "superior",
+      "area": [
+        "meio_ambiente"
+      ],
       "cidade": "São Paulo",
       "estado": "SP",
       "lat": -23.5505,
       "lng": -46.6333,
-      "salario": null,
-      "vagas": null,
+      "salario": 5500,
+      "vagas": 15,
       "dt_publicacao": null,
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": null,
@@ -1110,21 +1120,25 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-scmsp226",
       "orgao": "Irmandade da Santa Casa de Misericórdia de São PauloProcesso Seletivo de Candidatos a Concurso de Pós Graduação 2027",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
+      "cargo": "Médico Residente",
       "escolaridade": "superior",
-      "area": [],
+      "area": [
+        "saude"
+      ],
       "cidade": "São Paulo",
-      "estado": "",
+      "estado": "SP",
       "lat": -23.5505,
       "lng": -46.6333,
       "salario": 2221.48,
-      "vagas": null,
+      "vagas": 50,
       "dt_publicacao": null,
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2026-12-06",
@@ -1134,7 +1148,9 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "ibade-131",
@@ -1142,23 +1158,26 @@
       "esfera": "Municipal",
       "cargo": "Cargo não informado",
       "escolaridade": null,
-      "area": [],
-      "cidade": "Não informado",
-      "estado": "",
+      "area": [
+        "educacao"
+      ],
+      "cidade": "Humaitá",
+      "estado": "AM",
       "lat": null,
       "lng": null,
       "salario": 6520.36,
       "vagas": 5,
-      "dt_publicacao": null,
-      "dt_inscricao_abre": null,
+      "dt_publicacao": "2026-11-24",
+      "dt_inscricao_abre": "2026-11-24",
       "dt_inscricao_fecha": "2026-12-20",
-      "dt_prova": null,
+      "dt_prova": "2026-12-20",
       "regime": "estatutario",
       "link": "https://portal.ibade.selecao.site/edital/ver/131",
       "edital": "",
       "fonte": "IBADE",
       "statusRaw": "Inscrições abertas",
-      "status": "Inscrições abertas"
+      "status": "Inscrições abertas",
+      "fonteDados": "edital"
     },
     {
       "id": "ibade-130",
@@ -1171,27 +1190,28 @@
         "trabalho"
       ],
       "cidade": "Porto Velho",
-      "estado": "",
+      "estado": "RO",
       "lat": -8.7619,
       "lng": -63.9039,
       "salario": 5000,
       "vagas": 71,
-      "dt_publicacao": null,
-      "dt_inscricao_abre": null,
+      "dt_publicacao": "2026-10-28",
+      "dt_inscricao_abre": "2026-11-03",
       "dt_inscricao_fecha": "2026-12-07",
-      "dt_prova": null,
+      "dt_prova": "2027-02-21",
       "regime": "estatutario",
       "link": "https://portal.ibade.selecao.site/edital/ver/130",
       "edital": "",
       "fonte": "IBADE",
       "statusRaw": "Inscrições abertas",
-      "status": "Inscrições abertas"
+      "status": "Inscrições abertas",
+      "fonteDados": "edital"
     },
     {
       "id": "ibade-129",
       "orgao": "CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 22ª REGIÃO – CREF22/ES",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
+      "cargo": "Advogado I, Analista Administrativo I, Contador I",
       "escolaridade": null,
       "area": [
         "educacao",
@@ -1212,13 +1232,14 @@
       "edital": "",
       "fonte": "IBADE",
       "statusRaw": "Inscrições abertas",
-      "status": "Inscrições abertas"
+      "status": "Inscrições abertas",
+      "fonteDados": "edital"
     },
     {
       "id": "ibade-128",
       "orgao": "SECRETARIA DE SEGURANÇA, DEFESA E CIDADANIA DE RONDÔNIA - SESDEC",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
+      "cargo": "Prestador Voluntário de Serviços Administrativos",
       "escolaridade": null,
       "area": [
         "administracao",
@@ -1230,22 +1251,23 @@
       "lng": -63.9039,
       "salario": null,
       "vagas": null,
-      "dt_publicacao": null,
+      "dt_publicacao": "2026-11-30",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": null,
-      "dt_prova": null,
+      "dt_prova": "2026-12-06",
       "regime": "estatutario",
       "link": "https://portal.ibade.selecao.site/edital/ver/128",
       "edital": "",
       "fonte": "IBADE",
       "statusRaw": "Inscrições abertas",
-      "status": "Inscrições abertas"
+      "status": "Inscrições abertas",
+      "fonteDados": "edital"
     },
     {
       "id": "ibade-127",
       "orgao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO E CULTURA DE CHAPADÃO DO SUL/MS",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
+      "cargo": "Diretor de Escola e Diretor Adjunto de Escola",
       "escolaridade": null,
       "area": [
         "educacao",
@@ -1258,7 +1280,7 @@
       "lng": -54.6466,
       "salario": 4527.55,
       "vagas": null,
-      "dt_publicacao": null,
+      "dt_publicacao": "2026-12-03",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2026-12-07",
       "dt_prova": null,
@@ -1267,7 +1289,8 @@
       "edital": "",
       "fonte": "IBADE",
       "statusRaw": "Inscrições abertas",
-      "status": "Inscrições abertas"
+      "status": "Inscrições abertas",
+      "fonteDados": "edital"
     },
     {
       "id": "ibade-126",
@@ -1276,8 +1299,8 @@
       "cargo": "Cargo não informado",
       "escolaridade": null,
       "area": [],
-      "cidade": "Não informado",
-      "estado": "",
+      "cidade": "Itarana",
+      "estado": "ES",
       "lat": null,
       "lng": null,
       "salario": 6520.36,
@@ -1291,7 +1314,8 @@
       "edital": "",
       "fonte": "IBADE",
       "statusRaw": "Inscrições abertas",
-      "status": "Inscrições abertas"
+      "status": "Inscrições abertas",
+      "fonteDados": "edital"
     },
     {
       "id": "ibade-124",
@@ -1318,7 +1342,8 @@
       "edital": "",
       "fonte": "IBADE",
       "statusRaw": "Inscrições abertas",
-      "status": "Inscrições abertas"
+      "status": "Inscrições abertas",
+      "fonteDados": "edital"
     },
     {
       "id": "ibade-121",
@@ -1333,7 +1358,7 @@
       "lng": -40.3128,
       "salario": 6520.36,
       "vagas": 5,
-      "dt_publicacao": null,
+      "dt_publicacao": "2026-11-24",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2026-12-20",
       "dt_prova": null,
@@ -1342,13 +1367,14 @@
       "edital": "",
       "fonte": "IBADE",
       "statusRaw": "Inscrições abertas",
-      "status": "Inscrições abertas"
+      "status": "Inscrições abertas",
+      "fonteDados": "edital"
     },
     {
       "id": "ibade-118",
       "orgao": "CONSELHO REGIONAL DE ODONTOLOGIA DO MARANHÃO",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
+      "cargo": "Agente Administrativo, Advogado",
       "escolaridade": "superior",
       "area": [
         "saude"
@@ -1359,7 +1385,7 @@
       "lng": -44.3028,
       "salario": 14318.45,
       "vagas": 12,
-      "dt_publicacao": null,
+      "dt_publicacao": "2026-06-15",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2026-12-29",
       "dt_prova": null,
@@ -1368,7 +1394,8 @@
       "edital": "",
       "fonte": "IBADE",
       "statusRaw": "Inscrições abertas",
-      "status": "Inscrições abertas"
+      "status": "Inscrições abertas",
+      "fonteDados": "edital"
     },
     {
       "id": "ibade-110",
@@ -1385,16 +1412,17 @@
       "lng": -40.3128,
       "salario": 19505.66,
       "vagas": 139,
-      "dt_publicacao": null,
+      "dt_publicacao": "2026-12-07",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2026-12-14",
-      "dt_prova": null,
+      "dt_prova": "2026-12-13",
       "regime": null,
       "link": "https://portal.ibade.selecao.site/edital/ver/110",
       "edital": "",
       "fonte": "IBADE",
       "statusRaw": "Inscrições abertas",
-      "status": "Inscrições abertas"
+      "status": "Inscrições abertas",
+      "fonteDados": "edital"
     },
     {
       "id": "ifpe-tecnico-administrati",
@@ -1420,7 +1448,9 @@
       "edital": "",
       "fonte": "IFPE (Instituto Federal de PE)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "ifpe-professor",
@@ -1446,7 +1476,9 @@
       "edital": "",
       "fonte": "IFPE (Instituto Federal de PE)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "ifpe-professor-2",
@@ -1472,7 +1504,9 @@
       "edital": "",
       "fonte": "IFPE (Instituto Federal de PE)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "pci-saa-ms-abre-processo-sel",
@@ -10108,11 +10142,11 @@
   ],
   "llm": {
     "model": "gemini-3.6-flash",
-    "processados": 18,
-    "nAlterados": 18,
+    "processados": 19,
+    "nAlterados": 19,
     "nErros": 0,
-    "lidosDeEdital": 15,
-    "estimados": 3,
+    "lidosDeEdital": 10,
+    "estimados": 9,
     "semEdital": 0,
     "aplicado": true,
     "offset": 0,
