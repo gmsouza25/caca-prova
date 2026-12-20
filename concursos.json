@@ -38,7 +38,7 @@
       "id": "fgv-rfb26",
       "orgao": "Receita Federal do Brasil",
       "esfera": "Federal",
-      "cargo": "Cargo não informado",
+      "cargo": "Auditor-Fiscal da Receita Federal do Brasil, Analista-Tributário da Receita Federal do Brasil",
       "escolaridade": "superior",
       "area": [
         "fiscal"
@@ -49,8 +49,8 @@
       "lng": null,
       "salario": 22921.71,
       "vagas": 146,
-      "dt_publicacao": null,
-      "dt_inscricao_abre": null,
+      "dt_publicacao": "2026-12-18",
+      "dt_inscricao_abre": "2026-12-21",
       "dt_inscricao_fecha": "2026-12-21",
       "dt_prova": null,
       "regime": null,
@@ -58,7 +58,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-prefparintins",
@@ -417,7 +418,7 @@
       "id": "fgv-csjt23",
       "orgao": "Conselho Superior da Justiça do Trabalho",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
+      "cargo": "Juiz(a) do Trabalho Substituto(a)",
       "escolaridade": "superior",
       "area": [
         "trabalho"
@@ -428,7 +429,7 @@
       "lng": null,
       "salario": null,
       "vagas": null,
-      "dt_publicacao": null,
+      "dt_publicacao": "2024-06-27",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": null,
       "dt_prova": null,
@@ -437,7 +438,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-alesc23",
@@ -513,13 +515,14 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-cgmrj23",
       "orgao": "Controladoria Geral do Município do Rio de Janeiro",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
+      "cargo": "Contador",
       "escolaridade": null,
       "area": [],
       "cidade": "Rio de Janeiro",
@@ -537,7 +540,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-mpsp",
@@ -561,7 +565,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-banestes22",
@@ -587,13 +592,14 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-rfb22",
       "orgao": "Receita Federal do Brasil",
       "esfera": "Federal",
-      "cargo": "Cargo não informado",
+      "cargo": "Auditor / Analista",
       "escolaridade": "superior",
       "area": [
         "fiscal"
@@ -607,13 +613,14 @@
       "dt_publicacao": null,
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2026-12-21",
-      "dt_prova": null,
+      "dt_prova": "2025-04-21",
       "regime": null,
       "link": "https://conhecimento.fgv.br/concursos/rfb22",
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-pmespcabo22",
@@ -631,7 +638,7 @@
       "lng": -46.6333,
       "salario": 5482.51,
       "vagas": 2000,
-      "dt_publicacao": null,
+      "dt_publicacao": "2026-03-02",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2027-01-07",
       "dt_prova": null,
@@ -640,7 +647,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-tcees22",
@@ -667,7 +675,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-agenersa2022",
@@ -694,14 +703,15 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-seadap",
       "orgao": "Secretaria de Estado da Administração - SEAD-AP - Peritos",
       "esfera": "Estadual",
       "cargo": "AP - Peritos",
-      "escolaridade": null,
+      "escolaridade": "superior",
       "area": [
         "administracao"
       ],
@@ -711,7 +721,7 @@
       "lng": -51.0694,
       "salario": 11662.98,
       "vagas": 446,
-      "dt_publicacao": null,
+      "dt_publicacao": "2026-10-22",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": null,
       "dt_prova": null,
@@ -720,7 +730,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-cgesc22",
@@ -744,7 +755,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-trt13",
@@ -756,13 +768,13 @@
         "juridica",
         "trabalho"
       ],
-      "cidade": "Não informado",
-      "estado": "",
+      "cidade": "João Pessoa",
+      "estado": "PB",
       "lat": null,
       "lng": null,
       "salario": 16040.88,
       "vagas": null,
-      "dt_publicacao": null,
+      "dt_publicacao": "2026-08-03",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2027-02-12",
       "dt_prova": null,
@@ -771,7 +783,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-pss",
@@ -804,7 +817,7 @@
       "id": "fgv-pgesc22",
       "orgao": "Procuradoria-Geral do Estado de Santa Catarina",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
+      "cargo": "Procurador do Estado",
       "escolaridade": "superior",
       "area": [
         "juridica"
@@ -815,7 +828,7 @@
       "lng": -48.5485,
       "salario": 12300,
       "vagas": 18,
-      "dt_publicacao": null,
+      "dt_publicacao": "2024-09-06",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2026-12-21",
       "dt_prova": null,
@@ -824,7 +837,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-pmesqos2022",
@@ -843,7 +857,7 @@
       "lng": -46.6333,
       "salario": 5482.51,
       "vagas": 2000,
-      "dt_publicacao": null,
+      "dt_publicacao": "2022-08-13",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2027-01-07",
       "dt_prova": null,
@@ -852,7 +866,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-trt16",
@@ -870,7 +885,7 @@
       "lng": null,
       "salario": 16040.88,
       "vagas": null,
-      "dt_publicacao": null,
+      "dt_publicacao": "2025-10-15",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2027-02-12",
       "dt_prova": null,
@@ -879,7 +894,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-senado22",
