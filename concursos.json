@@ -1027,7 +1027,7 @@
       "id": "fcc-dpesp226",
       "orgao": "Defensoria Pública do Estado de São Paulo",
       "esfera": "Estadual",
-      "cargo": "Cargo não informado",
+      "cargo": "Agente de Defensoria Pública",
       "escolaridade": "superior",
       "area": [
         "juridica"
@@ -1047,13 +1047,15 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-dpeam124",
       "orgao": "Defensoria Publica do Estado do Amazonas",
       "esfera": "Estadual",
-      "cargo": "Cargo não informado",
+      "cargo": "Analista Jurídico de Defensoria",
       "escolaridade": "superior",
       "area": [
         "juridica"
@@ -1073,7 +1075,9 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-dpema125",
@@ -1312,7 +1316,7 @@
       "id": "ibade-127",
       "orgao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO E CULTURA DE CHAPADÃO DO SUL/MS",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
+      "cargo": "Diretor de Escola e Diretor Adjunto de Escola",
       "escolaridade": null,
       "area": [
         "educacao",
@@ -1325,16 +1329,17 @@
       "lng": -54.6466,
       "salario": 3847.97,
       "vagas": 337,
-      "dt_publicacao": null,
+      "dt_publicacao": "2026-12-03",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2026-12-30",
-      "dt_prova": null,
+      "dt_prova": "2026-12-07",
       "regime": null,
       "link": "https://portal.ibade.selecao.site/edital/ver/127",
       "edital": "",
       "fonte": "IBADE",
       "statusRaw": "Inscrições abertas",
-      "status": "Inscrições abertas"
+      "status": "Inscrições abertas",
+      "fonteDados": "edital"
     },
     {
       "id": "ibade-126",
@@ -14929,11 +14934,11 @@
   ],
   "llm": {
     "model": "gemini-3.6-flash",
-    "processados": 18,
-    "nAlterados": 16,
-    "nErros": 2,
-    "lidosDeEdital": 16,
-    "estimados": 0,
+    "processados": 19,
+    "nAlterados": 3,
+    "nErros": 16,
+    "lidosDeEdital": 1,
+    "estimados": 2,
     "semEdital": 0,
     "aplicado": true,
     "offset": 0,
