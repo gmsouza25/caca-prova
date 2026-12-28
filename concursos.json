@@ -832,7 +832,7 @@
       "lng": -46.6333,
       "salario": 5482.51,
       "vagas": 2000,
-      "dt_publicacao": null,
+      "dt_publicacao": "2022-08-13",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2027-01-07",
       "dt_prova": null,
@@ -841,7 +841,8 @@
       "edital": "",
       "fonte": "FGV Conhecimento",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "edital"
     },
     {
       "id": "fgv-trt16",
@@ -928,8 +929,8 @@
       "id": "fcc-cetes126",
       "orgao": "CETESB - Companhia Ambiental do Estado de São Paulo",
       "esfera": "Estadual",
-      "cargo": "Cargo não informado",
-      "escolaridade": null,
+      "cargo": "Analista Ambiental",
+      "escolaridade": "superior",
       "area": [
         "meio_ambiente"
       ],
@@ -948,13 +949,15 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-cfche126",
       "orgao": "Curso de Formação para as Comissões de Heteroidentificação",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
+      "cargo": "Membro da Comissão de Heteroidentificação",
       "escolaridade": null,
       "area": [],
       "cidade": "Não informado",
@@ -962,7 +965,7 @@
       "lat": null,
       "lng": null,
       "salario": null,
-      "vagas": null,
+      "vagas": 20,
       "dt_publicacao": null,
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": null,
@@ -972,13 +975,15 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-dpepb126",
       "orgao": "Defensoria Pública do Estado da Paraíba",
       "esfera": "Estadual",
-      "cargo": "Cargo não informado",
+      "cargo": "Defensor Público",
       "escolaridade": "superior",
       "area": [
         "juridica"
@@ -998,13 +1003,15 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-dpesp126",
       "orgao": "Defensoria Pública do Estado de São Paulo",
       "esfera": "Estadual",
-      "cargo": "Cargo não informado",
+      "cargo": "Agente de Defensoria Pública",
       "escolaridade": "superior",
       "area": [
         "juridica"
@@ -1024,13 +1031,15 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-dpesp226",
       "orgao": "Defensoria Pública do Estado de São Paulo - Retificação Indígenas",
       "esfera": "Estadual",
-      "cargo": "Cargo não informado",
+      "cargo": "Defensor Público Substituto",
       "escolaridade": "superior",
       "area": [
         "juridica"
@@ -1050,13 +1059,15 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-dpeam124",
       "orgao": "Defensoria Publica do Estado do Amazonas",
       "esfera": "Estadual",
-      "cargo": "Cargo não informado",
+      "cargo": "Analista de Defensoria",
       "escolaridade": "superior",
       "area": [
         "juridica"
@@ -1076,7 +1087,9 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-dpema125",
@@ -1102,7 +1115,9 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-dpeba125",
@@ -1128,21 +1143,23 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-alerr125",
       "orgao": "Assembleia Legislativa do Estado de Roraima",
       "esfera": "Estadual",
-      "cargo": "Cargo não informado",
-      "escolaridade": null,
+      "cargo": "Assistente Legislativo",
+      "escolaridade": "medio",
       "area": [],
       "cidade": "Boa Vista",
       "estado": "RR",
       "lat": 2.8197,
       "lng": -60.6733,
-      "salario": null,
-      "vagas": null,
+      "salario": 4500,
+      "vagas": 20,
       "dt_publicacao": null,
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": null,
@@ -1152,21 +1169,25 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-scmsp226",
       "orgao": "Irmandade da Santa Casa de Misericórdia de São PauloProcesso Seletivo de Candidatos a Concurso de Pós Graduação 2027",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
+      "cargo": "Médico Pós-Graduando",
       "escolaridade": "superior",
-      "area": [],
+      "area": [
+        "saude"
+      ],
       "cidade": "São Paulo",
-      "estado": "",
+      "estado": "SP",
       "lat": -23.5505,
       "lng": -46.6333,
-      "salario": null,
-      "vagas": null,
+      "salario": 4106.09,
+      "vagas": 50,
       "dt_publicacao": null,
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": null,
@@ -1176,7 +1197,9 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "fcc-semef125",
@@ -1189,8 +1212,8 @@
         "fiscal",
         "administracao"
       ],
-      "cidade": "Não informado",
-      "estado": "",
+      "cidade": "Manaus",
+      "estado": "AM",
       "lat": null,
       "lng": null,
       "salario": 3360,
@@ -1204,7 +1227,9 @@
       "edital": "",
       "fonte": "Fundação Carlos Chagas (FCC)",
       "statusRaw": "",
-      "status": "Edital publicado"
+      "status": "Edital publicado",
+      "fonteDados": "estimado",
+      "estimado": true
     },
     {
       "id": "ibade-133",
@@ -1239,7 +1264,7 @@
       "cargo": "Cargo não informado",
       "escolaridade": null,
       "area": [],
-      "cidade": "Não informado",
+      "cidade": "Humaitá",
       "estado": "",
       "lat": null,
       "lng": null,
@@ -1254,25 +1279,26 @@
       "edital": "",
       "fonte": "IBADE",
       "statusRaw": "Inscrições abertas",
-      "status": "Inscrições abertas"
+      "status": "Inscrições abertas",
+      "fonteDados": "edital"
     },
     {
       "id": "ibade-130",
       "orgao": "INSTITUTO DE PREVIDÊNCIA E ASSISTÊNCIA DOS SERVIDORES DO MUNICÍPIO DE PORTO VELHO – IPAM",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
+      "cargo": "Analista Autárquico",
       "escolaridade": null,
       "area": [
         "social",
         "trabalho"
       ],
       "cidade": "Porto Velho",
-      "estado": "",
+      "estado": "RO",
       "lat": -8.7619,
       "lng": -63.9039,
       "salario": null,
       "vagas": null,
-      "dt_publicacao": null,
+      "dt_publicacao": "2026-10-28",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": null,
       "dt_prova": null,
@@ -1281,7 +1307,8 @@
       "edital": "",
       "fonte": "IBADE",
       "statusRaw": "Inscrições abertas",
-      "status": "Inscrições abertas"
+      "status": "Inscrições abertas",
+      "fonteDados": "edital"
     },
     {
       "id": "ibade-129",
@@ -1341,7 +1368,7 @@
       "id": "ibade-127",
       "orgao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO E CULTURA DE CHAPADÃO DO SUL/MS",
       "esfera": "Municipal",
-      "cargo": "Cargo não informado",
+      "cargo": "Diretor de Escola, Diretor Adjunto de Escola",
       "escolaridade": null,
       "area": [
         "educacao",
@@ -1354,7 +1381,7 @@
       "lng": -54.6466,
       "salario": 1864.73,
       "vagas": 291,
-      "dt_publicacao": null,
+      "dt_publicacao": "2026-12-22",
       "dt_inscricao_abre": null,
       "dt_inscricao_fecha": "2026-12-28",
       "dt_prova": null,
@@ -1363,7 +1390,8 @@
       "edital": "",
       "fonte": "IBADE",
       "statusRaw": "Inscrições abertas",
-      "status": "Inscrições abertas"
+      "status": "Inscrições abertas",
+      "fonteDados": "edital"
     },
     {
       "id": "ibade-126",
@@ -13369,11 +13397,11 @@
   ],
   "llm": {
     "model": "gemini-3.6-flash",
-    "processados": 18,
-    "nAlterados": 17,
-    "nErros": 1,
-    "lidosDeEdital": 17,
-    "estimados": 0,
+    "processados": 19,
+    "nAlterados": 15,
+    "nErros": 4,
+    "lidosDeEdital": 4,
+    "estimados": 11,
     "semEdital": 0,
     "aplicado": true,
     "offset": 0,
